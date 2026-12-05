@@ -30,6 +30,7 @@ jupyter notebook ISE291_Final_Report.ipynb
 ```
 
 ## 📁 Files
+| `Presentation.pdf` | Project presentation slides |
 | File | Description |
 |---|---|
 | `ISE291_Final_Report.ipynb` | Full analysis notebook |
